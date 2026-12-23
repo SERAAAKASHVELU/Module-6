@@ -1,32 +1,57 @@
 # # 🐍 Python OOP: Polymorphism with Classes
+# AIM
+To create two classes, `Beans` and `Mango`, and define a generic function that accepts any object and determines its type (Fruit or Vegetable) and color using polymorphism.
 
-## 🎯 AIM
+# ALGORITHM
+1. Create a class named `Beans`.
+2. Define the `type()` method to print "Vegetable".
+3. Define the `color()` method to print "Green".
+4. Create a class named `Mango`.
+5. Define the `type()` method to print "Fruit".
+6. Define the `color()` method to print "Yellow".
+7. Define a generic function named `func(obj)`.
+8. Call the `type()` and `color()` methods inside the function.
+9. Create objects for Beans and Mango classes.
+10. Pass both objects to the generic function.
+11. Display the output.
 
-To create two specific classes — `Beans` and `Mango`. Then, create a **generic function** that can accept any object and determine its **type** (Fruit or Vegetable) and **color**, using polymorphism.
+# PROGRAM
 
----
+```python
+class Beans:
+    def type(self):
+        print("Vegetable")
 
-## 🧠 ALGORITHM
+    def color(self):
+        print("Green")
 
-1. **Create Class `Beans`**:
-   - Define `type()` method that prints `"Vegetable"`.
-   - Define `color()` method that prints `"Green"`.
+class Mango:
+    def type(self):
+        print("Fruit")
 
-2. **Create Class `Mango`**:
-   - Define `type()` method that prints `"Fruit"`.
-   - Define `color()` method that prints `"Yellow"`.
+    def color(self):
+        print("Yellow")
 
-3. **Define Generic Function `func(obj)`**:
-   - Call `obj.type()` and `obj.color()` — this works with both `Beans` and `Mango` objects, showcasing **polymorphism**.
+def func(obj):
+    obj.type()
+    obj.color()
 
-4. **Create Objects**:
-   - Instantiate `Beans` and `Mango`.
-   - Pass them to `func()` and execute the program.
+obj1 = Beans()
+obj2 = Mango()
 
----
+func(obj1)
+func(obj2)
+```
 
-## 💻 Program
+# OUTPUT
 
-## Output
+```text
+Vegetable
+Green
+Fruit
+Yellow
+```
 
-## Result
+# RESULT
+
+Thus, the Python program to demonstrate polymorphism using Beans and Mango classes was executed successfully.
