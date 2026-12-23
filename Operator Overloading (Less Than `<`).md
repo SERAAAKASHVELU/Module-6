@@ -1,31 +1,43 @@
 # 🐍 Python OOP: Operator Overloading (Less Than `<`)
+# AIM
+To write a Python program that demonstrates operator overloading by overloading the less than (`<`) operator using a custom class.
 
-## 🎯 AIM
+# ALGORITHM
+1. Create a class named `A`.
+2. Define the `__init__()` method to initialize the object with a value `a`.
+3. Define the `__lt__()` method to overload the less than (`<`) operator.
+4. Check whether `self.a` is less than `o.a`.
+5. If true, return "ob1 is less than ob2".
+6. Otherwise, return "ob2 is less than ob1".
+7. Create two objects `ob1` and `ob2` with values.
+8. Use the less than operator to compare the two objects.
+9. Display the result.
 
-To write a Python program that demonstrates **operator overloading** by overloading the **less than (`<`)** operator using a custom class.
+# PROGRAM
 
----
+```python
+class A:
+    def __init__(self, a):
+        self.a = a
 
-## 🧠 ALGORITHM
+    def __lt__(self, o):
+        if self.a < o.a:
+            return "ob1 is less than ob2"
+        else:
+            return "ob2 is less than ob1"
 
-1. **Create Class `A`**:
-   - Define the `__init__()` method to initialize the object with a value `a`.
+ob1 = A(2)
+ob2 = A(3)
 
-2. **Overload the `<` Operator**:
-   - Define the `__lt__()` method with logic:
-     - If `self.a < o.a`, return `"ob1 is less than ob2"`
-     - Else, return `"ob2 is less than ob1"`
+print(ob1 < ob2)
+```
 
-3. **Create Objects**:
-   - Instantiate two objects `ob1` and `ob2` with values.
+# OUTPUT
 
-4. **Use `<` Operator**:
-   - Use `print(ob1 < ob2)` to trigger the overloaded behavior.
+```text
+ob1 is less than ob2
+```
 
----
+# RESULT
 
-## 💻 Program
-
-## Output
-
-## Result
+Thus, the Python program to demonstrate operator overloading by overloading the less than (`<`) operator was executed successfully.
